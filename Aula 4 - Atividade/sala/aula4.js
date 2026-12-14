@@ -5,7 +5,7 @@ let precoGasolina = 7.01;
 let precoDiesel = 4.59;
 let kmPercorridos = prompt('Quantos km percorreu? ');
 let precoPorLitro = prompt("Quantos km por litro o seu carro faz?");
-let litrosConsumidos = kmPercorridos / kmPorLitro;
+let litrosConsumidos = kmPercorridos / precoPorLitro;
 let custoViagem = 0;
 
 if(tipoCombustivel === 'etanol'){
